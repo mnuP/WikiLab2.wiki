@@ -12,7 +12,9 @@ Para esta prueba de laboratorio, se le pidió al grupo realizar de forma exitosa
 
 Los elementos de red utilizados se les daran dos grandes clasificasiones. Segun la capa a la que pertenecen (hablaremos mayormente de capa 2 y 3) ó segun si son dispositivos intermedios o terminales. Para los dispositivos terminales, usaremos seis PCs enumerados del 1 al 6 los cuales los la funte o destino de los mensajes y datos. Por otro lado, para los dispositivos intermedios usaremos tres switches y un router, siendo estos los dispositivos que se encargaran de permitir la comunicacion y el intercambio de informacion. En la Imagen 1 los dispositivos terminales (o hosts) se identifican con un circulo rojo, los intermedios con uno azul.
 
+![Image1v](https://github.com/mnuP/WikiLab2/blob/main/DispositivosUT.png)
 
+Imagen 1 - Elementos de Red.
 
 
 
@@ -32,7 +34,7 @@ Finalmente, se organizaron todos los cables que iban desde la sala de redes hast
 
 ![Image1](https://github.com/mnuP/WikiLab2/blob/main/SaladeRedesIMG.png)
 
-Imagen 1 - Sala de Redes.
+Imagen 2 - Sala de Redes.
 
 ### 
 
