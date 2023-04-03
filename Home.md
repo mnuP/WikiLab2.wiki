@@ -47,7 +47,7 @@ La configuracion basica de los dispostivos comienza por la asignacion de Direcci
 > Imagen 3 - Verificacion direccionamiento PC1.
 
 
-Seguidamente se realizo el proceso de configuracion basica de los Switches y Routers que consiste en basicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del dia. En este caso, y en la configuracion avanzada, siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios.
+Seguidamente se realizo el proceso de configuracion basica de los Switches y Routers que consiste en basicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del dia. En este caso, y en la configuracion avanzada, siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios[2].
 
 ### 3.2 Configuracion avanzada y creacion de VLANs
 
@@ -55,7 +55,7 @@ Para la configuracion avanzada se utilizaron la serie de pasos indicada en la le
 
 Seguidamente se realizo la creacion de las diferentes VLANs y la asignacion de sus respectivos nombres (VLAN 30: Tecnologia, VLAN 15: Makteting, VLAN 10: Tesoreria) utilizando el comando "name _nombre_". Finalmente, se realizo la asignacion de puertos a cada una de las VLANs (nuevamente siguiendo la tabla de asiganciones), el proceso consiste en ingresar a la interface (puertos) utilizando el comando "interface range fa0/#-#" para luego asignar esa serie de puertos a la VLAN requerida utilizando el comando "switchport access VLAN #", este proceso se debe realizar con cada una de las VLANs. Cabe recalcar que para la asignacion de los puertos a la VLAN de gestion (en este caso VLAN 99) se utiliza ademas del ya mencionado "swichtport mode trunk" el "switchport trunk native VLAN 99". Finalmente, se realiza la configurion de la interfaz de gestion asignandole a la VLAN 99 la direccion IP y mascara de subred indicada en la tabla de direccionamiento[1].
 
-Para realizar la verificacion de la configuracion avanzada y la creacion de las VLANs podemos utilizar diversos comandos. En este caso, para verificar la asignacion de puertos y creacion de VLANs utilizaremos "show vlan brief" (Imagen 4) y para la asignacion de IP y mascara de subred utilizaremos "show running-config" (Imagen 5). Cabe recalcar que utilizando el comando "show running-config" tambien podemos verificar la asignacion de puertos, sin embargo "show vlan brief" nos brinda un resumen mucho mas organizado. 
+Para realizar la verificacion de la configuracion avanzada y la creacion de las VLANs podemos utilizar diversos comandos. En este caso, para verificar la asignacion de puertos y creacion de VLANs utilizaremos "show vlan brief" (Imagen 4) y para la asignacion de IP y mascara de subred utilizaremos "show running-config" (Imagen 5). Cabe recalcar que utilizando el comando "show running-config" tambien podemos verificar la asignacion de puertos, sin embargo "show vlan brief" nos brinda un resumen mucho mas organizado[3]. 
 
 
 ![Image4](https://github.com/mnuP/WikiLab2/blob/main/show_vlan_brief.png)
@@ -145,3 +145,9 @@ La solucion de este problema consistio en simplemente realizar una re-asignacion
 
 ***
 ## 7. Referencias
+
+[1] J. M. Aranda, "Simulación red LAN", 2023, Práctica de Laboratorio No. 2 Configuración y simulación de Red LAN, Chia, Colombia.
+
+[2] J. M. Aranda, "Lecture#3", Cisco Switch - Basic configuration. Slides, Chia, Colombia, Content Library.
+
+[3] "Cisco Packet Tracer - Skills for All". skillsforall. https://skillsforall.com/learningcollections/cisco-packet-tracer (accedido el 3 de abril de 2023).
