@@ -44,6 +44,25 @@ Para la construccion de la tolopogia en la sala de redes se siguio el diagrama b
 
 La configuracion basica de los dispostivos comienza por la asignacion de Direcciones IP, Mascaras de subred y puertas de enlace a los distintos PCs siguiendo la tabla de direccionamiento red LAN [1]. Ademas, se realiza su debida verificacion utilizando el comando "ipconfig /all" y comparando la asignacion realizada con los valores dados en la tabla [1].
 
+![Image2](https://github.com/mnuP/WikiLab2/blob/main/ipconfigp1.png)
+
+Imagen 3 - Verificacion direccionamiento PC1.
+
+Seguidamente se realizo el proceso de configuracion basica de los Switches y Routers que consiste en basicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del dia. En este caso siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios.
+
+### Configuracion avanzada y creacion de VLANs
+
+Para la configuracion avanzada se utilizaron la serie de pasos indicada en la lectura recomendada Swich Config[2]. Basicamente, consistio en la configuracion de los puertos asignando modo de acceso o modo troncal a cada puerto (segun la distribucion indicada en la tabla de asignaciones de VLANs[1]) utilizando los comandos "switchport mode access", "switchport mode trunck". 
+
+Seguidamente se realizo la creacion de las diferentes VLANs y la asignacion de sus respectivos nombres (VLAN 30: Tecnologia, VLAN 15: Makteting, VLAN 10: Tesoreria) utilizando el comando "name _nombre_". Finalmente, se realizo la asignacion de puertos a cada una de las VLANs (nuevamente siguiendo la tabla de asiganciones), el proceso consiste en ingresar a la interface (puertos) utilizando el comando "interface range fa0/#-#" para luego asignar esa serie de puertos a la VLAN requerida utilizando el comando "switchport access VLAN #", este proceso se debe realizar con cada una de las VLANs. Cabe recalcar que para la asignacion de los puertos a la VLAN de gestion (en este caso VLAN 99) se utiliza ademas del ya mencionado "swichtport mode trunk" el "switchport trunk native VLAN 99". Finalmente, se realiza la configurion de la interfaz de gestion asignandole a la VLAN 99 la direccion IP y mascara de subred indicada en la tabla de direccionamiento[1].
+
+Para realizar la verificacion de la configuracion avanzada y la creacion de las VLANs podemos utilizar diversos comandos. En este caso, para verificar la asignacion de puertos y creacion de VLANs utilizaremos "show vlan brief" (Imagen 4) y para la asignacion de IP y mascara de subred utilizaremos "show running-config" (Imagen 5). Cabe recalcar que utilizando el comando "show running-config" tambien podemos verificar la asignacion de puertos, sin embargo "show vlan brief" nos brinda un resumen mucho mas organizado. 
+
+
+
+
+
+
 
 
 ***
