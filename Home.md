@@ -119,3 +119,12 @@ Verifique que sea posible hacer Telnet desde un PCa los demás switches y al rou
 ![Image11](https://github.com/mnuP/WikiLab2/blob/main/telnetR1.png)
 > Imagen 11 - Telnet desde PC1 hacia R1.
 
+Finalmente, se utilizo la herramienta de simulacion (Imagen 12) para analizar y ver de una manera mas detallada los protocolos al momento de generar trafico. En este caso centrandonos en los protocolos STP y ARP. 
+
+
+> Imagen 12 - Herramienta de simulacion.
+
+El protocolo STP fue configurado para evitar los bucles en la red, este protocolo lo podemos ver activo al momento de ejecutar, por ejemplo, el comando ping desde alguno de los dispositivos asegudarando de esta forma un trafico ideal de la informacion y los datos. Por otro lado el protocolo ARP tambien lo logramos ver presente al momento de intentar mandar un mensaje, mas especificamente en este ejemplo el router realiza el protocolo ARP para solicitar la direccion fisica del dispositivo al cual le quiere enviar el mensaje. Esto se puede ver claramente en la Imagen 13 en donde se contruye y se envia una peticion por el puerto fa0/1 del R1.
+
+
+> Imagen 13 - Modelo OSI.
