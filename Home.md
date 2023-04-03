@@ -116,4 +116,6 @@ Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  
 Verifique que sea posible hacer Telnet desde un PCa los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar?Capture la verificación realizada.
 - Para acceder a telnet se usara el comando "telnet _ip address_" de esta forma podremos acceder y configurar un router o switch remotamente (Imagen 11).
 
+![Image11](https://github.com/mnuP/WikiLab2/blob/main/telnetR1.png)
+> Imagen 11 - Telnet desde PC1 hacia R1.
 
