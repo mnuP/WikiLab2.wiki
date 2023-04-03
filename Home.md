@@ -81,7 +81,7 @@ Para realizar la verificacion final del funcionamiento general de la red LAN se 
 
 > Imagen 7 - Ping PC1 a PC4 (Misma VLAN).
 
-
+![Image8](https://github.com/mnuP/WikiLab2/blob/main/PingDVLAN.png)
 > Imagen 8 - Ping PC1 a PC5 (Distinta VLAN).
 
 ![Image9](https://github.com/mnuP/WikiLab2/blob/main/PingDG.png)
