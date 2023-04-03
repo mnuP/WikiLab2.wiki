@@ -90,5 +90,24 @@ Para realizar la verificacion final del funcionamiento general de la red LAN se 
 ***
 ## 4. Respuesta a las preguntas y Protocolos Identificados
 
+Las respuestas a la preguntas que aparecen en el documento guia han sido respondidas y documentadas a lo largo de esta WIKI. Sin embargo, esta seccion busca sintetizar de forma organizada las respuestas a estas preguntas.
+
+¿Qué comando TCP/IP debe utilizar (Para verificar la asignacion de direcciones IP en cada una de las interfaces NIC de los PCs)? 
+-Para ello se utilizo el comando "ipconfig /all" (Imagen 3).
+
+¿Qué  comando  CISCO  debe utilizar (Verifique  que  se  hayan  creado  y  configurado  correctamente  las  VLANs)? 
+- Se utilizo el comando "show vlan brief" (Imagen 4).
+
+Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? 
+- Se utilizo el comando "Ping" (Imagen 7).
+
+¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? 
+- Si tienen conectividad (Imagen 9). Esto, ya que se logro configurar exitosamente tanto la puerta de enlace como las VLANs en los Swiches junto a sus puertos troncales y de acceso (numeral 3.2).
+
+¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué?
+- Si tienen conectividad (Imagen 8). Esto, ya que se logro configurar exitosamente tanto la puerta de enlace como las VLANs en los Swiches junto a sus puertos troncales y de acceso (numeral 3.2). Ademas, tambien es un signo de que se asignaron exitosamente las direcciones IP de cada dispositivo segun la tabla de direccionamiento. 
+
+Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  debeutilizar?¿Cuál  Switch  fue asignado como puenteraíz?¿Por qué?
+- Para verificar la informacion del protocolo STP utilizamos el comando "show spanning-tree" en el switch 1. Con la informacion dada a partir de ejecutar el comando, podemos saber que el switch 1 fue asignado como puente raiz ya que hay un mensaje explicito que lo afirma (Imagen 10). Esto debido al analisis de 2 items o caracteristicas, las cuales son la prioridad y MAC address buscando el valor mas bajo.
 
 
