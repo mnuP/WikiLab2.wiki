@@ -126,5 +126,14 @@ Finalmente, se utilizo la herramienta de simulacion (Imagen 12) para analizar y 
 
 El protocolo STP fue configurado para evitar los bucles en la red, este protocolo lo podemos ver activo al momento de ejecutar, por ejemplo, el comando ping desde alguno de los dispositivos asegudarando de esta forma un trafico ideal de la informacion y los datos. Por otro lado el protocolo ARP tambien lo logramos ver presente al momento de intentar mandar un mensaje, mas especificamente en este ejemplo el router realiza el protocolo ARP para solicitar la direccion fisica del dispositivo al cual le quiere enviar el mensaje. Esto se puede ver claramente en la Imagen 13 en donde se contruye y se envia una peticion por el puerto fa0/1 del R1.
 
-
+![Image13](https://github.com/mnuP/WikiLab2/blob/main/contruccionARP.png)
 > Imagen 13 - Modelo OSI.
+
+***
+## 5. Retos Presentados
+
+***
+## 6. Conclusiones
+
+***
+## 7. Referencias
