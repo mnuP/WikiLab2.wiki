@@ -78,7 +78,7 @@ Para este paso tambien podemos hacer una verificacion para validar y corroborar 
 
 Para realizar la verificacion final del funcionamiento general de la red LAN se realizaron pruebas de conectividad entre PCs de la misma VLAN (Imagen 7), PCs de distitas VLAN (Imagen 8) y de PCs con su puerta de enlace (Imagen 9). Para esto se utilizo el comando "ping", a continuacion se muestran algunas de las pruebas exitosas al usar este comando.
 
-
+![Image7](https://github.com/mnuP/WikiLab2/blob/main/PingMVLAN.png)
 > Imagen 7 - Ping PC1 a PC4 (Misma VLAN).
 
 ![Image8](https://github.com/mnuP/WikiLab2/blob/main/PingDVLAN.png)
