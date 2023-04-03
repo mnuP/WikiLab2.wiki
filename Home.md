@@ -84,7 +84,7 @@ Para realizar la verificacion final del funcionamiento general de la red LAN se 
 
 > Imagen 8 - Ping PC1 a PC5 (Distinta VLAN).
 
-
+![Image9](https://github.com/mnuP/WikiLab2/blob/main/PingDG.png)
 > Imagen 9 - Ping PC1 a Puerta de Enlace.
 
 ***
