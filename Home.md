@@ -48,6 +48,7 @@ La configuracion basica de los dispostivos comienza por la asignacion de Direcci
 
 Imagen 3 - Verificacion direccionamiento PC1.
 
+
 Seguidamente se realizo el proceso de configuracion basica de los Switches y Routers que consiste en basicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del dia. En este caso siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios.
 
 ### Configuracion avanzada y creacion de VLANs
@@ -59,8 +60,14 @@ Seguidamente se realizo la creacion de las diferentes VLANs y la asignacion de s
 Para realizar la verificacion de la configuracion avanzada y la creacion de las VLANs podemos utilizar diversos comandos. En este caso, para verificar la asignacion de puertos y creacion de VLANs utilizaremos "show vlan brief" (Imagen 4) y para la asignacion de IP y mascara de subred utilizaremos "show running-config" (Imagen 5). Cabe recalcar que utilizando el comando "show running-config" tambien podemos verificar la asignacion de puertos, sin embargo "show vlan brief" nos brinda un resumen mucho mas organizado. 
 
 
+![Image4](https://github.com/mnuP/WikiLab2/blob/main/show_vlan_brief.png)
+
+Imagen 4 - Verificacion VLANs switch.
+
 
 ![Image5](https://github.com/mnuP/WikiLab2/blob/main/show_running_config.png)
+
+Imagen 5 - Verificacion direccionamiento Switch.
 
 
 
