@@ -24,10 +24,12 @@ Primeramente, se realizara un repaso de el cableado estructurado que ya se tení
 ![Tabla 1 ](https://github.com/mnuP/WikiLab2/blob/main/Tabla%20distribucion%20patchpannels%20de%20interconexion.png)
 > Tabla 1 - Disposicion PunchDowns de PachPannels de Interconexion.
 
+
 Finalmente, se organizaron todos los cables que iban desde la sala de redes hasta la sala de cableado obteniendo la Imagen 1.
 
 ![Image1](https://github.com/mnuP/WikiLab2/blob/main/SaladeRedesIMG.png)
 > Imagen 2 - Sala de Redes.
+
 
 ### Topologia
 
@@ -39,13 +41,13 @@ Para la construccion de la tolopogia en la sala de redes se siguio el diagrama b
 
 ### Configuracion basica
 
-La configuracion basica de los dispostivos comienza por la asignacion de Direcciones IP, Mascaras de subred y puertas de enlace a los distintos PCs siguiendo la tabla de direccionamiento red LAN [1]. Ademas, se realiza su debida verificacion utilizando el comando "ipconfig /all" y comparando la asignacion realizada con los valores dados en la tabla [1].
+La configuracion basica de los dispostivos comienza por la asignacion de Direcciones IP, Mascaras de subred y puertas de enlace a los distintos PCs siguiendo la tabla de direccionamiento red LAN[1]. Ademas, se realiza su debida verificacion utilizando el comando "ipconfig /all" y comparando la asignacion realizada con los valores dados en la tabla[1].
 
 ![Image2](https://github.com/mnuP/WikiLab2/blob/main/ipconfigp1.png)
 > Imagen 3 - Verificacion direccionamiento PC1.
 
 
-Seguidamente se realizo el proceso de configuracion basica de los Switches y Routers que consiste en basicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del dia. En este caso siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios.
+Seguidamente se realizo el proceso de configuracion basica de los Switches y Routers que consiste en basicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del dia. En este caso, y en la configuracion avanzada, siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios.
 
 ### Configuracion avanzada y creacion de VLANs
 
@@ -59,9 +61,15 @@ Para realizar la verificacion de la configuracion avanzada y la creacion de las 
 ![Image4](https://github.com/mnuP/WikiLab2/blob/main/show_vlan_brief.png)
 > Imagen 4 - Verificacion VLANs switch.
 
-
 ![Image5](https://github.com/mnuP/WikiLab2/blob/main/show_running_config.png)
 > Imagen 5 - Verificacion direccionamiento Switch.
+
+
+Finalmente, la configuracion realizada para el router. Para esta, tambien se hizo uso de los pasos dados en la lectura recomendada "Switch - Basic configuration" los cuales consisten en crear y configurar las subinterfaces para las diferentes VLANs que hemos configurado previamente en los switches, para ello basta con acceder a la sub-interfaz utilizando el comando "interface fa0/0.#", ejecutar el comando "encapsulation dot1q #" (es importante recalcar que para la vlan de gestion "99" usaremos "native" al final del comando) y asignar la direccion IP y mascara de subred con el comando "ip address #.#.#.#  #.#.#.#" (en este caso esa será la puerta de enlace para los dispositivos de cada VLAN). 
+
+Para este paso tambien podemos hacer una verificacion para validar y corroborar que los datos fueron asignados correctamente. Para esto, vasta con utilizar el comando "show runnin-config" obteniendo la Imagen 6, en la cual se puede observar que todo fue asignado correctamente.
+
+
 
 
 
