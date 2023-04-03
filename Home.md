@@ -14,7 +14,7 @@ Para esta prueba de laboratorio, se le pidió al grupo realizar de forma exitosa
 Una vez analizados los pendientes y estudiado los pasos a seguir, el grupo hizo uso de la herramienta Cisco Packet Tracer para visualizar la sala de redes, y poder trazar la ruta de trabajo dentro de Packer Tracer para realizar el laboratorio. La primera tarea consistio en identificar y organizar los dispositivos necesarios para el desarrollo del laboratorio. Los elementos de red utilizados se les daran dos grandes clasificasiones. Segun la capa a la que pertenecen (hablaremos mayormente de capa 2 y 3) ó segun si son dispositivos intermedios o terminales. Para los dispositivos terminales, usaremos seis PCs enumerados del 1 al 6 los cuales los la funte o destino de los mensajes y datos. Por otro lado, para los dispositivos intermedios usaremos tres switches y un router, modelos Switch CISCO Serie 2960 y Router Cisco 2811 respectivamente, siendo estos los dispositivos que se encargaran de permitir la comunicacion y el intercambio de informacion. En la Imagen 1 los dispositivos terminales (o hosts) se identifican con un circulo rojo, los intermedios con uno azul.
 
 ![Image1v](https://github.com/mnuP/WikiLab2/blob/main/DispositivosUT.png)
-Imagen 1 - Elementos de Red.
+ Imagen 1 - Elementos de Red.
 
 
 ### Sala de Redes
