@@ -60,6 +60,8 @@ Para realizar la verificacion de la configuracion avanzada y la creacion de las 
 
 
 
+![Image5](https://github.com/mnuP/WikiLab2/blob/main/show_running_config.png)
+
 
 
 
