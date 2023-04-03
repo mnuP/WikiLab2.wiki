@@ -69,6 +69,7 @@ Finalmente, la configuracion realizada para el router. Para esta, tambien se hiz
 
 Para este paso tambien podemos hacer una verificacion para validar y corroborar que los datos fueron asignados correctamente. Para esto, vasta con utilizar el comando "show runnin-config" obteniendo la Imagen 6, en la cual se puede observar que todo fue asignado correctamente.
 
+
 ![Image6](https://github.com/mnuP/WikiLab2/blob/main/show_runnning_router.png)
 > Imagen 6 - Verificacion Sub-Interfaces Router.
 
