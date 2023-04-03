@@ -132,6 +132,14 @@ El protocolo STP fue configurado para evitar los bucles en la red, este protocol
 ***
 ## 5. Retos Presentados
 
+Al momento de realizar el montaje y la configuracion de la red LAN no hubo mayor complicacion, ya que la metodologia se baso en seguir ordenadamente la serie de pasos brindados en las lecturas recomendadas. Sin embargo, las complicaciones empezaron al momento de realizar la verificacion general (numeral 3.4) por primera vez. Cuando se intento verificar la conectividad de los PCs, se tuvo exito al ejecutar el comando ping entre PCs de misma VLAN, sin embargo esto no resulto cuando se trataba de PCs de VLANs distintas o cuando se verificaba la conectividad con la puerta de enlace. 
+
+Al enfrentarce a este reto, con acompañamiento del profesor encargado, se propuso realizar un proceso de "troubleshooting" verificando capa por capa la configuracion realizada, mas especificamente el grupo se centro en examinar las capas 2 y 3. Durante este proceso se reviso la configuracion de los distintos puertos de los switches, la configuracion de las VLANs y la asignacion de puertos a sus respectivas VLANs (capa 2) y ademas, chequear la configuracion de direcciones ip, mascaras de subred y puertas de enlace de cada uno de los nodos, switches y que el router cuente con cada una de las sub-interfaces requeridas. 
+
+A partir de esta metodologia el grupo logro encontrar el error que impedia el buen funcionamiento de la red. El problema consistia en que se habia asignado incorrectamente el puerto troncal del router. En vez de que se indicara que el puerto fa0/1 era el puerto troncal que iba conectado con el switch 2, se configuro que este puerto fuese el fa0/2, siendo esto contrario a la topologia dada para la realizacion de la red y teniendo como resultado el problema mencionado. 
+
+La solucion de este problema consistio en simplemente realizar una re-asignacion siguiendo exactamente la topologia brindada.
+
 ***
 ## 6. Conclusiones
 
