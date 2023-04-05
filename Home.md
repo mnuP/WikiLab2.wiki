@@ -4,7 +4,7 @@
 
 ## 1. Introducción
 
-Para esta prueba de laboratorio, se le pidió al grupo realizar de forma exitosa la configuración y simulación de una red LAN implementando una topología dada, junto con su cableado estructurado. Para el desarrollo de este laboratorio, se utilizó un archivo de Cisco Packet Tracer de una actividad anteriormente realizada en el curso, que contenía una sala de redes simulada con su cableado estructurado realizado. Para ello, el grupo identificó junto con el documento prestado por el profesor, los pasos a seguir dentro de la sala de redes para completar satisfactoriamente la prueba de laboratorio.
+Para esta prueba de laboratorio, se le pidió al grupo realizar de forma exitosa la configuración y simulación de una red LAN implementando una topología dada, junto con su cableado estructurado. Para el desarrollo de este laboratorio, se utilizó un archivo de Cisco Packet Tracer de una actividad anteriormente realizada en el curso que contenía una sala de redes simulada con su cableado estructurado realizado. Para ello, el grupo identificó, junto con el documento prestado por el profesor, los pasos a seguir dentro de la sala de redes para completar satisfactoriamente la prueba de laboratorio.
 
 ***
 ## 2. Montaje
@@ -65,7 +65,7 @@ Para realizar la verificación de la configuración avanzada y la creación de l
 > Imagen 5 - Verificación direccionamiento Switch.
 
 
-Finalmente, la configuración realizada para el router. Para esta, también se hizo uso de los pasos dados en la lectura recomendada "Switch - Basic configuration" los cuales consisten en crear y configurar las subinterfaces para las diferentes VLANs que hemos configurado previamente en los switches, para ello basta con acceder a la sub-interfaz utilizando el comando "interface fa0/0.#", ejecutar el comando "encapsulation dot1q #" (es importante recalcar que para la vlan de gestión "99" usaremos "native" al final del comando) y asignar la dirección IP y mascara de subred con el comando "ip address #.#.#.#  #.#.#.#" (en este caso esa será la puerta de enlace para los dispositivos de cada VLAN). 
+Finalmente, la configuración realizada para el router. Para esta, también se hizo uso de los pasos dados en la lectura recomendada "Switch - Basic configuration" los cuales consisten en crear y configurar las subinterfaces para las diferentes VLANs que se han configurado previamente en los switches, para ello basta con acceder a la sub-interfaz utilizando el comando "interface fa0/0.#", ejecutar el comando "encapsulation dot1q #" (es importante recalcar que para la vlan de gestión "99" usaremos "native" al final del comando) y asignar la dirección IP y mascara de subred con el comando "ip address #.#.#.#  #.#.#.#" (en este caso esa será la puerta de enlace para los dispositivos de cada VLAN). 
 
 Para este paso también podemos hacer una verificación para validar y corroborar que los datos fueron asignados correctamente. Para esto, vasta con utilizar el comando "show runnin-config" obteniendo la Imagen 6, en la cual se puede observar que todo fue asignado correctamente.
 
